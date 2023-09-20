@@ -28,3 +28,13 @@ Esimerkkejä verkkopeitteistä:
 <!--EndFragment-->
 </body>
 </html>
+
+Alunperin verkkopeitettä ei tarvittu, vaan IP-osoitteen ensimmäisestä oktetista voitiin päätellä verkko- ja koneosien välinen raja. Kyseessä ovat ns. luokalliset osoitteet (class based addressing scheme).
+
+* A-luokka 1 - 127 16 miljoonaa konetta / verkko, järjetön määrä yhteen verkkoon
+* B-Luokka 128 - 191, 65 tuhatta konetta / verkko, edelleen liian suuri määrä koneita yhteen verkkoon
+* C-luokka 192 - 223, 254 konetta / verkko, useimille suuryrityksille liian pieni
+* D-luokka 224 -239, ryhmälähetysosoitteet (multicast group)
+* E-luokka 240 - 255, kokeilut ja kehitysprojektit (experimental)
+
+😄 Ja ymmärsivät aikoinaan varata oman koneen sisäiseen liikenteeseen viimeisen A-luokan. Windows-koneiden reititystaulussa ohjataan kaikki `127`-alkuisiin osoitteisiin liikenteen yhteen loopback-osoitteeseen `127.0.0.1` eli vedettiin 16 miljoonaa osoitetaa kankkulankaivoon.
