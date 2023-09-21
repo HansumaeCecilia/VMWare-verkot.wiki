@@ -64,3 +64,7 @@ Internetissä käytetään ns. hierarkkisia nimiä, jotka nimeävät yleensä ko
 NAT-palvelin muuttaa lähiverkon sisällä käyettävät yksityiset IP-osoitteet julkisiksi IP-osoitteiksi silloin, kun lähiverkosta liikennöidään internettiin. Monissa organisaatioissa palvelua käytetään myös omien sisäisten lähiverkkojen välillä liikennöitäessä. Palvelua käytetään IPv4-osoitteiden kanssa, koska niitä ei riitä enää kaikille maailman internettiin liitetyille koneille. IPv6, jossa osoitteessa on 128 bittiä, ei käytä NAT-palvelua.
 
 ![image](https://github.com/HansumaeCecilia/VMWare-verkot/assets/122267926/9d549ae1-640a-418c-a1be-a3b81a1be8ec)
+
+Edellisessä kuvassa on tyypillisen kodin tai pienyrityksen verkko. Tietokoneissa käytetään intranet-osoitteita. Reitittimessä on operaattorilta saatu julkinen IP-osoite. Kun työasema lähettää dataa internettiin lähettäjän IP-osoitteen tilalle pannaan reitittimen julkinen IP-osoite. Laitteiden NAT-palvelu on oikeasti NAPT- (Network Address and Port Translation) tai PAT-prosessi (Port Address Translation)
+
+Lisää NAT:n toiminnasta löytyy https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/wiki
